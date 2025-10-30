@@ -1,0 +1,532 @@
+/*********************CSS Reset ********************/
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    border: none;
+  
+  }
+  html{
+    font-size: 60%;
+  }
+  
+
+
+  /********************Pop Up Message**************************************/
+  .message{
+    position: sticky;
+    top: 0;
+    border-radius: 1rem;
+    max-width: 68vw;
+    margin: 0 auto;
+    background-color: rgb(237 191 96);
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.message span{
+  font-size:2rem;
+  color:black;
+}
+.message i:hover{
+  color:black;
+  cursor:pointer;
+}
+.fa-times{
+  font-size: 1.5rem;
+}
+
+
+/*************Header section*****************************/
+
+section{
+  max-width: 1143px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.header{
+  background-color:wheat;
+  box-shadow:0 0.5rem 1rem rgba(0,0,0,0.1);;
+  position: sticky;
+  top:0;
+  left:0; 
+  right:0;
+  z-index: 1000;
+}
+
+.header .flex{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+.header .flex .logo{
+  font-size: 3rem;
+  color:black;
+  padding-top:1rem ;
+}
+
+
+/*****************Navbar***********************************/
+
+.header .flex .navbar a{
+  margin:0 1.5rem;
+  font-size: 1.8rem;
+  color:black;
+   padding: 7px;
+ 
+}
+
+.navbar a:hover{
+  color:rgb(241, 231, 231);;
+  background-color: rgb(201, 191, 191);
+  border-radius: 5px;
+}
+
+
+/*****************Profile*************************/
+ .inactive{
+  display: none;
+}
+
+.header .flex .profile {
+  position: absolute;
+  text-align: center;
+  top: 8rem;
+  right: 1rem;
+  background-color: white;
+  border-radius: 0.5rem;
+  border: 2px solid black;
+  padding: 1rem;
+  width: 27rem;
+  height: 18rem;
+  /* display: none; */
+  animation: fadein .2s linear;
+}
+
+@keyframes fadein{
+  0%{
+    transform:translateY(1rem);
+  }
+}
+header .flex .profile p {
+  text-align: center;
+  color: black;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.btn,
+.delete-btn,
+.option-btn{
+  display: block;
+  text-align: center;
+    width: 100%;
+    margin-top: 0.7rem;
+    border-radius: 0.5rem;
+    padding: 1.5rem 3rem;
+    font-size: 1.5rem;
+    text-transform: capitalize;
+    color: white;
+    cursor: pointer;
+}
+.btn{
+  background-color: rgb(30, 201, 201);
+}
+.btn:hover{
+  background-color: aqua;
+}
+.delete-btn{
+  background-color: rgb(204, 42, 42);
+}
+.delete-btn:hover{
+  background-color: rgb(255, 0, 0);
+}
+
+/* .flex-btn{
+   display: flex;
+   gap:1rem;
+   flex-flow: column;
+} */
+
+
+.header .flex .icon  {
+  font-size: 2rem;
+  cursor: pointer;
+  color: grey;
+  margin-left: 1.7rem;
+
+}
+
+#menu-btn{
+  display:none;
+}
+/**************************Dshboard************************/
+.dash{
+
+  font-size: 4rem;
+  color: #686060;;
+  margin-bottom: 2rem;
+  text-align: center;
+  text-transform: uppercase
+}
+.fa-gauge{
+  color: black;
+
+}
+
+.dashboard .box-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(27rem,1fr));
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.dashboard .box-container .box{
+  text-align: center;
+  border: 2px solid black;
+  border-radius: 8px;
+  text-align: center;
+  padding: 2rem;
+  background-color: aliceblue;
+
+}
+
+ 
+.dashboard .box-container .box h3{
+  font-size: 2.7rem;
+  color:black;
+
+}
+
+.dashboard .box-container .box p{
+  padding:1.5rem;
+  border-radius: 0.5rem;
+  background-color:whitesmoke ;
+  font-size: 1.8rem;
+  color:rgb(146, 135, 135);
+  margin:1rem 0;
+}
+
+
+/*****************************Update admine profile Form ***********************/
+
+.form-container{
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-container form{
+  padding:2rem;
+  text-align: center;
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+  background-color: whitesmoke;
+  border-radius: 0.5rem;
+  width: 50rem;
+  border:2px solid black;
+}
+
+.form-container form h3{
+  text-transform: uppercase;
+  color:black;
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+}
+
+.form-container form p{
+  font-size: 1.8rem;
+  color:rgb(163, 159, 159);
+  margin-bottom: 1rem;
+  border-radius: 0.5rem;
+}
+
+
+
+.form-container form .box{
+  width: 100%;
+  margin:1rem 0;
+  border-radius: .5rem;
+  background-color: whitesmoke;
+  padding:1.4rem;
+  font-size: 1.8rem;
+  color:black;
+}
+
+/**********************Add Products********************/
+.heading{
+  font-size: 4rem;
+  color:black;
+  margin-bottom: 2rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+.add-products form{
+  max-width: 768px;
+  margin: 0 auto;   
+  background-color: whitesmoke;
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);;
+  border:2px solid black;
+  border-radius: 0.5rem;
+  padding:2rem;
+}
+
+.add-products form .flex{
+  display: flex;
+  gap:1.5rem;
+  flex-wrap: wrap;
+}
+
+.add-products form .flex .inputBox{
+  flex:1 1 25rem;
+} 
+.add-products form span{
+  font-size:1.8rem;
+  color:grey;
+}
+.add-products form .box{
+  font-size: 1.8rem;
+  background-color: #ebe9e9;;
+  border-radius: 0.5rem;
+  padding:1.4rem;
+  width: 100%;
+  margin-top: 1.5rem;
+}
+.add-products form textarea{
+  height: 5.4rem;
+  resize: none;
+}
+.empty{
+  border: 2px solid black;
+  padding:1.5rem;
+  background-color: whitesmoke;
+  box-shadow: 0 0.5 2rem rgba(0,0,0,0.1);
+  text-align: center;
+  color:grey;
+  border-radius: 0.5rem;
+  font-size: 3rem;
+  text-transform: capitalize;
+}
+
+/*****************Display Products************/
+.show-products .box-container{
+  display: flex;
+  flex-wrap: wrap;
+  
+  gap:1.5rem;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.show-products .box-container .box{
+  background-color: whitesmoke;
+  box-shadow:0 0.5rem 1rem rgba(0,0,0,0.1);
+  border-radius: .5rem;
+  border:2px solid black;
+  padding:2rem;
+  text-align: center;
+}
+.show-products .box-container .box img{
+  width: 100%;
+  height: 20rem;
+  object-fit: contain;
+  margin-bottom: 1.5rem;
+}
+.show-products .box-container .box .name{
+  font-size: 2rem;
+  color:black;
+}
+.show-products .box-container .box .price{
+  font-size: 2rem;
+  color:rgb(150, 150, 172);
+  margin:.5rem 0;
+}
+.show-products .box-container .box .details{
+  font-size: 1.5rem;
+  color:rgb(0, 0, 0);
+  line-height: 2;
+}
+.option-btn{
+  background-color: rgb(231, 158, 22) ;
+}
+.option-btn:hover{
+  background-color: orange ;
+}
+
+
+
+/***************************Update PRoducts***********/
+
+.update-product form{
+  background-color: whitesmoke;
+  box-shadow: 0 0.5 1rm 1rem rgba(0,0,0,0.1);
+  border-radius: 0.5rem;
+  border:2px solid black;
+  padding:2rem;
+  max-width: 50rem;
+  margin:0 auto;
+}
+
+.update-product form .image-container{
+  margin-bottom: 2rem;
+}
+.update-product form .image-container .main-image img{
+  height: 20rem;
+  width: 100%;
+  object-fit: contain;
+}
+.update-product form .image-container .sub-image{
+  display: flex;
+  gap:1rem;
+  justify-content: center;
+  margin:1rem 0;
+}
+.update-product form .image-container .sub-image img{
+  height: 5rem;
+  width: 7rem;
+  object-fit: contain;
+  padding:0.2rem;
+  border:0.7px solid black;
+  cursor: pointer;
+  transition: 0.2s linear;
+}
+.update-product form .image-container .sub-image img:hover{
+  transform: scale(1.1);
+}
+.update-product form .box{
+  width: 100%;
+  border-radius: 0.5rem;
+  padding:1.4rem;
+  font-size: 1.8rem;
+  color:black;
+  background-color:rgb(240, 236, 228);
+  margin:1rem 0;
+}
+.update-product form span{
+  font-size: 1.7rem;
+  color:rgb(88, 87, 87);
+}
+/*******************************Orders****************/
+.orders .box-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 33rem);
+  gap:1.5rem;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.orders .box-container .box{
+  padding:2rem;
+  padding-top: 1rem;
+  border-radius: 0.5rem;
+  border:2px solid black;
+  background-color: whitesmoke;
+}
+
+.orders .box-container .box p{
+  line-height: 1.5;
+  font-size: 2rem;
+  color:rgb(0, 0, 0);
+  margin:1rem 0;
+}
+
+.orders .box-container .box p span{
+  color:rgb(110, 110, 109);
+}
+.orders .box-container .select{
+  margin-bottom: 0.5rem;
+  width: 100%;
+  background-color: lightseagreen;
+  padding:1rem;
+  font-size: 1.8rem;
+  color:black;
+  border-radius: .5rem;
+  border:2px solid black;
+}
+
+
+/***************Admin Accounts and User Messages*******************/
+.accounts .box-container,
+.contact .box-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 33rem);
+  gap:1.5rem;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.accounts .box-container .box,
+.contact .box-container .box{
+  padding:2rem;
+  padding-top: 0.5rem;
+  border-radius: 0.5rem;
+  text-align: center;
+  border:2px solid black;
+  background-color: whitesmoke;
+}
+
+.accounts .box-container .box p,
+.contact .box-container .box p{
+  font-size: 2rem;
+  color:rgb(141, 137, 137);
+  margin: 1rem 0;
+}
+
+.accounts .box-container .box p span,
+.contact .box-container .box p span{
+  color:rgb(26, 226, 210);
+}
+
+
+
+
+
+
+
+
+
+
+
+/****************************MEdia queries***********************/
+
+@media (max-width:968px){
+  html{
+    font-size: 45%;
+  }
+}
+@media (max-width:768px){
+  #menu-btn{
+    display:inline-block;
+  }
+
+  .header .flex .navbar{
+    position: absolute;
+    top:99%; 
+    left:0; 
+    right:0;
+    border: 1px solid black;
+    background-color: whitesmoke;
+    transition: 2s ease-in-out;
+    /* clip-path: polygon(0 0, 100% 0, 100% 0, 0 0); */
+ }
+
+ .header .flex .navbar a{
+    display: block;
+    margin:2rem;
+    text-align: center;
+ }
+ .active{
+      clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);  /**close**/
+
+    /* clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%); open*/
+ }
+ 
+
+}
+
+
